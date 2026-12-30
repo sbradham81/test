@@ -1,1 +1,1 @@
-console.log("Hello World");
+alter("uh-oh!")
